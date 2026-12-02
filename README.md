@@ -68,10 +68,9 @@ while True:
         conn.close()
 ```
 ## OUPUT
-<img width="1917" height="1020" alt="3 c 1" src="https://github.com/user-attachments/assets/b4cb8979-3144-4d1e-9206-77b962c6f316" />
+<img width="1916" height="975" alt="3 c 1" src="https://github.com/user-attachments/assets/677a0388-af07-4385-8cfa-75a346ba564f" />
 
-
-<img width="1917" height="1021" alt="3 c 2" src="https://github.com/user-attachments/assets/f0ff4cb7-691f-48e1-b858-c867ad0a92f8" />
+<img width="1917" height="1018" alt="3 c 2" src="https://github.com/user-attachments/assets/7c88d9e0-b18e-482c-bb3d-4b715139408e" />
 
 ## RESULT
 Thus, the python program for creating File Transfer using TCP Sockets Links was 
